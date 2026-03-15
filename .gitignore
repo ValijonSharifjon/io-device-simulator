@@ -1,0 +1,15 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# Binaries
+io-simulator
+
+# Makefile intermediate files
+*.d
+
+# IDE / Editor folders
+*.vscode/
+*.idea/
